@@ -1,1 +1,1 @@
-Welcome to the ArchiveTimeUtility wiki!
+Welcome to the ArchiveTimeUtility wiki! Head over to [the next page](https://github.com/tehLuaX/ArchiveTimeUtility/wiki/Using-ArchiveTimeUtility) in order to learn how to use this ATU.
